@@ -1,19 +1,15 @@
 {
- "generatedAt": "2026-11-15T16:07:58.593Z",
+ "generatedAt": "2026-12-02T06:37:59.502Z",
  "note": "Monthly split-adjusted closes. PRICE RETURN — excludes dividends. See scripts/sync.mjs.",
  "symbols": {
   "aapl": {
    "ticker": "AAPL",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 356.27,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 351.19,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 27.63
-    },
     {
      "date": "2016-12-30",
      "close": 28.955
@@ -491,8 +487,12 @@
      "close": 344.63
     },
     {
-     "date": "2026-11-13",
-     "close": 356.27
+     "date": "2026-11-30",
+     "close": 354
+    },
+    {
+     "date": "2026-12-01",
+     "close": 351.19
     }
    ]
   },
@@ -500,14 +500,10 @@
    "ticker": "MSFT",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 523.88,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 475.46,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 60.26
-    },
     {
      "date": "2016-12-30",
      "close": 62.14
@@ -985,8 +981,12 @@
      "close": 521.91
     },
     {
-     "date": "2026-11-13",
-     "close": 523.88
+     "date": "2026-11-30",
+     "close": 487.2
+    },
+    {
+     "date": "2026-12-01",
+     "close": 475.46
     }
    ]
   },
@@ -994,14 +994,10 @@
    "ticker": "NVDA",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 162.85,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 156.67,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 2.305
-    },
     {
      "date": "2016-12-30",
      "close": 2.6685
@@ -1479,8 +1475,12 @@
      "close": 204.64
     },
     {
-     "date": "2026-11-13",
-     "close": 162.85
+     "date": "2026-11-30",
+     "close": 152.55
+    },
+    {
+     "date": "2026-12-01",
+     "close": 156.67
     }
    ]
   },
@@ -1488,14 +1488,10 @@
    "ticker": "GOOGL",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 295.77,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 299.975,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 38.794
-    },
     {
      "date": "2016-12-30",
      "close": 39.6225
@@ -1973,8 +1969,12 @@
      "close": 279.84
     },
     {
-     "date": "2026-11-13",
-     "close": 295.77
+     "date": "2026-11-30",
+     "close": 295.16
+    },
+    {
+     "date": "2026-12-01",
+     "close": 299.975
     }
    ]
   },
@@ -1982,14 +1982,10 @@
    "ticker": "AMZN",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 266.66,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 262.48,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 37.5285
-    },
     {
      "date": "2016-12-30",
      "close": 37.4935
@@ -2467,8 +2463,12 @@
      "close": 240.35
     },
     {
-     "date": "2026-11-13",
-     "close": 266.66
+     "date": "2026-11-30",
+     "close": 258.74
+    },
+    {
+     "date": "2026-12-01",
+     "close": 262.48
     }
    ]
   },
@@ -2476,14 +2476,10 @@
    "ticker": "META",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 641.69,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 647.97,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 118.42
-    },
     {
      "date": "2016-12-30",
      "close": 115.05
@@ -2961,8 +2957,12 @@
      "close": 614.99
     },
     {
-     "date": "2026-11-13",
-     "close": 641.69
+     "date": "2026-11-30",
+     "close": 633.47
+    },
+    {
+     "date": "2026-12-01",
+     "close": 647.97
     }
    ]
   },
@@ -2970,14 +2970,10 @@
    "ticker": "TSLA",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 390.22,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 424.46,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 12.6267
-    },
     {
      "date": "2016-12-30",
      "close": 14.246
@@ -3455,8 +3451,12 @@
      "close": 399.81
     },
     {
-     "date": "2026-11-13",
-     "close": 390.22
+     "date": "2026-11-30",
+     "close": 413.73
+    },
+    {
+     "date": "2026-12-01",
+     "close": 424.46
     }
    ]
   },
@@ -3464,14 +3464,10 @@
    "ticker": "JPM",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 346.19,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 324.11,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 80.17
-    },
     {
      "date": "2016-12-30",
      "close": 86.29
@@ -3949,8 +3945,12 @@
      "close": 337.04
     },
     {
-     "date": "2026-11-13",
-     "close": 346.19
+     "date": "2026-11-30",
+     "close": 322.31
+    },
+    {
+     "date": "2026-12-01",
+     "close": 324.11
     }
    ]
   },
@@ -3958,14 +3958,10 @@
    "ticker": "AVGO",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 347.01,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 341.86,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 17.049
-    },
     {
      "date": "2016-12-30",
      "close": 17.677
@@ -4443,8 +4439,12 @@
      "close": 326.08
     },
     {
-     "date": "2026-11-13",
-     "close": 347.01
+     "date": "2026-11-30",
+     "close": 324.3
+    },
+    {
+     "date": "2026-12-01",
+     "close": 341.86
     }
    ]
   },
@@ -4452,14 +4452,10 @@
    "ticker": "NFLX",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 62.15,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 61.02,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 11.7
-    },
     {
      "date": "2016-12-30",
      "close": 12.38
@@ -4937,8 +4933,12 @@
      "close": 62.08
     },
     {
-     "date": "2026-11-13",
-     "close": 62.15
+     "date": "2026-11-30",
+     "close": 61.58
+    },
+    {
+     "date": "2026-12-01",
+     "close": 61.02
     }
    ]
   },
@@ -4946,14 +4946,10 @@
    "ticker": "COST",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 1106.21,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 1077.06,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 150.11
-    },
     {
      "date": "2016-12-30",
      "close": 160.11
@@ -5431,8 +5427,12 @@
      "close": 1012.28
     },
     {
-     "date": "2026-11-13",
-     "close": 1106.21
+     "date": "2026-11-30",
+     "close": 1079.73
+    },
+    {
+     "date": "2026-12-01",
+     "close": 1077.06
     }
    ]
   },
@@ -5440,14 +5440,10 @@
    "ticker": "DIS",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 118.97,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 130.98,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 99.12
-    },
     {
      "date": "2016-12-30",
      "close": 104.22
@@ -5925,8 +5921,12 @@
      "close": 110.94
     },
     {
-     "date": "2026-11-13",
-     "close": 118.97
+     "date": "2026-11-30",
+     "close": 128.59
+    },
+    {
+     "date": "2026-12-01",
+     "close": 130.98
     }
    ]
   },
@@ -5934,14 +5934,10 @@
    "ticker": "SPY",
    "source": "nasdaq",
    "basis": "split-adjusted close, excludes dividends",
-   "first": "2016-11-30",
-   "last": "2026-11-13",
-   "latestClose": 754.37,
+   "first": "2016-12-30",
+   "last": "2026-12-01",
+   "latestClose": 739.05,
    "monthly": [
-    {
-     "date": "2016-11-30",
-     "close": 220.38
-    },
     {
      "date": "2016-12-30",
      "close": 223.53
@@ -6419,8 +6415,12 @@
      "close": 755.72
     },
     {
-     "date": "2026-11-13",
-     "close": 754.37
+     "date": "2026-11-30",
+     "close": 732.92
+    },
+    {
+     "date": "2026-12-01",
+     "close": 739.05
     }
    ]
   }

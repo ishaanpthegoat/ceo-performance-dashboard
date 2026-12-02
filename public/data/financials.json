@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-15T16:07:58.593Z",
+ "generatedAt": "2026-12-02T06:37:59.502Z",
  "source": "SEC EDGAR XBRL companyfacts",
  "note": "Cash-flow-statement values as most recently restated. Currency USD.",
  "companies": {
@@ -2240,6 +2240,16 @@
      "revenue": 94425000000,
      "netIncome": 12404000000,
      "fiscalEnd": "2025-09-27"
+    },
+    {
+     "fy": 2026,
+     "buybacks": 9000000000,
+     "dividends": 2634000000,
+     "capex": 8698000000,
+     "operatingCashFlow": 19270000000,
+     "revenue": 102344000000,
+     "netIncome": 9899000000,
+     "fiscalEnd": "2026-10-03"
     }
    ]
   }
